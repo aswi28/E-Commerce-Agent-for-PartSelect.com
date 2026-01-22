@@ -1,0 +1,312 @@
+
+
+All fields from the webpage:
+{
+
+    small details ( single string/ number)
+    "product id" : manufacturer part number (identifier in both SS and RAG)
+    "product name": 
+    "number of reviews: 
+   rated by verfied customers or not:
+   official OEM: yes / no
+    "partselect_number_block": "PartSelect Number PS3406971",
+  "manufacturer_part_number_block": "Manufacturer Part Number W10195416",( again)
+  "manufactured_by_block": "Manufactured by Whirlpool for KitchenAid, Whirlpool, Maytag, Kenmore",
+  "price_block": "$33.48",
+  "availability_block": "In Stock",
+  "shipping_time_block": "Order now and your part arrives by Dec 15!",
+  "installation_difficulty_block": "Very Easy",
+  "installation_time_block": "15 - 30 mins",
+works with aplliances" : (under this part works with the following products)
+  "replacable part numbers": (under this part# replaces.)
+  
+  
+  Textual fields( long texts):
+  
+  "product_description": "This OEM gray Dishwasher Lower Dishrack Wheel Assembly is a plastic kit that allows the rack to slide in and out of the dishwasher easily. If it breaks or becomes damaged, sliding will feel difficult. This can happen due to normal wear and tear, and the part should be replaced if this occurs. Check your model number and user manual to make sure this part is correct. It attaches directly to the dishrack. To repair, open the dishwasher door and pull out the lower dishrack. Next, push the tab from both sides and it should pop out. To install the new wheel assembly, place it on the rack and make sure the caps overlap the wire from the inside before you clip it in place by pushing the wheel. It measures roughly 3x6 inches.",
+ 
+ why buy this real (OEM) thing: 
+ Benefits of OEM : POints under OEM from PartSelect
+ Disadvantages of other manufacturer: Points under generic.
+  "related_parts": [(under you may also need)
+    {
+      "title": "Affresh Dishwasher Cleaner Tablets - 6",
+      "price":
+      "availablilty" :
+      "offer percentage":
+    },
+    ...likewise for all related parts
+  ],
+  "troubleshooting_symptoms": [
+    This part fixes the following symptoms: {"Not cleaning dishes properly",
+    "Door won’t close",
+    "Noisy",
+    "Door latch failure",
+    "Leaking",
+    "Will Not Start"}
+    
+  ],
+  "
+  "customer_reviews" ( retieve all customer reviews): [
+    {
+      "rating": "5",
+      "title": "Fits perfectly and works great.  Easy to install.",
+      "body": "Fits perfectly and works great.  Easy to install.",
+      "date": "June 1, 2024"
+      "verfieid purchase": 
+    },
+    .... like wise for all reviews
+  ],
+  "customer_repair_stories": [
+    {
+      "title": "Bottom Rack Wheel Assembly",
+      "story": "Installation was very easy. The online video was excellent and clear. Thanks",
+      "difficulty": "Very Easy",
+      "time": "Less than 15 mins"
+      "tools": 
+    },
+    .. for all customer repairs stories.
+  ],
+  "qa_section": [
+    {
+      "question": "How many wheel assemblies come in the order? For model number WDT910SAYH0",
+      "answer": "The dish-rack roller is sold individually. We hope this information helps!"
+      "number of people who found this helpful": 
+    },
+    .. likewise for all questions and answers.
+  ],
+  "model_cross_reference": ( what models this part works weel with) [
+    "Kenmore 2213222N414 Dishwasher",
+    "Kenmore 2213223N414 Dishwasher",
+    "Kenmore 2213229N414 Dishwasher",
+    "Kenmore 2214523N611 Dishwasher",
+    "Kenmore 2214545N711 Dishwasher",
+    "Whirlpool 66213292K112 Dishwasher",
+    "Whirlpool 66213299K112 Dishwasher",
+    "Kenmore 66513222N410 Dishwasher",
+    "Kenmore 66513222N411 Dishwasher",
+    "Kenmore 66513222N412 Dishwasher",
+    "Kenmore 66513222N413 Dishwasher",
+    "Kenmore 66513223N410 Dishwasher",
+    "Kenmore 66513223N411 Dishwasher",
+    "Kenmore 66513223N412 Dishwasher",
+    "Kenmore 66513223N413 Dishwasher",
+    "Kenmore 66513223N414 Dishwasher",
+    "Kenmore 66513229N410 Dishwasher",
+    "Kenmore 66513229N411 Dishwasher",
+    "Kenmore 66513229N412 Dishwasher",
+    "Kenmore 66513229N413 Dishwasher",
+    "Kenmore 66513229N414 Dishwasher",
+    "Kenmore 66513252K110 Dishwasher",
+    "Kenmore 66513252K111 Dishwasher",
+    "Kenmore 66513252K112 Dishwasher",
+    "Kenmore 66513252K113 Dishwasher",
+    "Kenmore 66513252K114 Dishwasher",
+    "Kenmore 66513252K115 Dishwasher",
+    "Kenmore 66513253K110 Dishwasher",
+    "Kenmore 66513255K110 Dishwasher",
+    "Kenmore 66513255K111 Dishwasher"
+  ],
+  
+  "raw_text": "Official Whirlpool W10195416 Lower Dishrack Wheel – PartSelect.com Skip to main content EasyApplianceParts is now PartSelect! We've merged our sites to provide a better shopping experience for you. Full Details ✖ Sign In | Create Account Your Account | Your Account Your Orders Your Models Your Subscriptions Your Models Home Find by Brand Find by Product Find by Symptom Blog Repair Help Water Filter Finder 1-866-319-8402 Contact Order Status Sign out Back Appliance Brands Admiral Frigidaire General Electric Jenn-Air KitchenAid LG Maytag Whirlpool White-Westinghouse See all Appliance Brands Lawn Equipment Brands Ariens Briggs and Stratton Echo Husqvarna MTD Murray Poulan Troy-Bilt See all Lawn Equipment Brands Back Appliances Dishwasher Dryer Stove Refrigerator Washer See all Appliances Lawn Equipment Lawn Mower Snow Blower Lawn Tractor Chainsaw Tiller Generator See all Lawn Equipment Close Keep typing for more specific results... 1-866-319-8402 Monday to Saturday 8am - 8pm EST Order Status Your Account Sign In Create Account Your Models Your Account Your Orders Your Models Your Subscriptions Sign out Sign In Your Account Order Status Create Account Find by Brand Find by Product Find by Symptom Contact Blog Repair Help Water Filters Top Appliance Brands See All > Whirlpool General Electric Samsung Frigidaire Top Lawn Equipment Brands See All > Toro Briggs & Stratton Husqvarna Craftsman Admiral Amana Ariens Baratza Beko Bionaire Blomberg Bosch Briggs and Stratton Caloric Calphalon CrockPot Crosley Dacor Echo Ego Electrolux Estate Frigidaire General Electric Gibson Greenworks Haier Hardwick Hoover Hotpoint Husqvarna Industrial Air Inglis Jenn-Air Kawasaki Kelvinator Kenmore KitchenAid Kobalt Kohler LG Lawn Boy Lelit Mantis MTD Magic Chef Maytag Midea Murray Nespresso Norge Nortek Opal Penn Pflueger Poulan Power Wheels RCA RedMax Rheem Rikon Roper Ruud Ryobi Samsung Shakespeare Sharp Shindaiwa Shimano Snapper Smeg Speed Queen Tappan Tecumseh Toro Troy-Bilt Weed Eater Whirlpool White Mountain White-Westinghouse Top Appliances See All > Dishwasher Dryer Stove Refrigerator Washer Top Lawn Equipment See All > Lawn Mower Chainsaw String Trimmer Hedge Trimmer Generator Aerator Air Compressor Air Conditioner Auger Blower Chainsaw Chipper Shredder Clearing Saw Cooktop Cultivator Dehumidifier Dethatcher Dishwasher Dryer Edger Freezer Garbage Disposal Generator Hedge Trimmer Ice Maker Laundry Accessories Lawn Mower Lawn Tractor Lawn Tractor Accessories Log Splitter Microwave Microwave Oven Combo Pole Saw Power Broom Pressure Washer Refrigerator Seeder Small Engine Snow Blower Sod Cutter Sprayer Spreader Stove/Oven String Trimmer Stump Grinder Sweeper Tiller Trash Compactor Wall Oven Washer Washer Dryer Combo Water Pump Keep typing for more specific results... Price Match Guarantee Fast Shipping All Original Manufacturer Parts Genuine Quality 1 Year Warranty Home Dishwasher Wheel or Roller W10195416 ✖ Your coupon for will be reflected when you check out! ✖ Your coupon for has been applied and will be reflected when you check out! ✖ Hello! You're visiting the PartSelect site in U.S. Would you like to shop on the Canadian site? Stay on this site Go to Canadian site ✖ Model Number Locations 1 Select Category Type Select Category Type 2 Select Product Type Select Product Type 3 Select {MODEL} Type Select {MODEL} Type Sample Model Number Tags Model numbers can be made up of numbers (1005400, for example) or a combination of letters and numbers (LAT1000AAE). The model number will most likely appear on either a paper sticker or a metal plate. Your appliance's model number tag may look similar to the sample model number tags shown here (model number highlighted in yellow): Need more info? View the FAQs ✖ EasyApplianceParts is Now PartSelect! On April 3, EasyApplianceParts merged with our long-time sister site, PartSelect Same trusted genuine parts, service and expert team. All existing EasyApplianceParts orders will ship as planned. Shop with confidence on PartSelect for all your genuine parts needs! Start Shopping PartSelect.ca Full Details Install videos! Easy Hover to zoom See part 2 in the diagram ( Grid squares measure 1x1 inch ) Get in touch, we're here to help! 1-866-319-8402 Monday to Saturday 8am - 8pm EST customerservice@partselect.com Lower Dishrack Wheel W10195416 ★★★★★ ★★★★★ 394 Reviews Very Easy 15 - 30 mins Rated by verified customers $ Price Match Official OEM $ 33.48 In Stock 1 2 3 4 5 6 7 8 9 10+ Add to cart Order now and your part arrives by Dec 15! Does this part fit my model? Need help finding your model number? Search PartSelect Number PS3406971 Manufacturer Part Number W10195416 Manufactured by Whirlpool for KitchenAid, Whirlpool, Maytag, Kenmore Jump to: Product Description Related Parts Part Videos Troubleshooting Customer Reviews Customer Repair Stories Questions and Answers Model Cross Reference Product Description Lower Dishrack Wheel Specifications This OEM gray Dishwasher Lower Dishrack Wheel Assembly is a plastic kit that allows the rack to slide in and out of the dishwasher easily. If it breaks or becomes damaged. sliding will feel difficult. This can happen due to normal wear and tear, and the part should be replaced if this occurs. Check your model number and user manual to make sure this part is correct. It attaches directly to the dishrack. To repair, open the dishwasher door and pull out the lower dishrack. Next, push the tab from both sides and it should pop out. To install the new wheel assembly, place it on the rack and make sure the caps overlap the wire from the inside before you clip it in place by pushing the wheel. It measures roughly 3x6 inches. How Buying OEM Parts Can Save You Time and Money Why buy the real thing? OEM stands for Original Equipment Manufacturer. Simply put, this means that the company who made your appliance is also supplying the replacement part for it. OEM from PartSelect Genuine brand name Guaranteed to fit Superior quality and durability 1 year warranty Generic Unknown manufacturer No fit guarantee Inconsistent quality and lifespan Limited warranty and support Back to Top You May Also Need ? Affresh Dishwasher Cleaner Tablets - 6 22% OFF $ 17.10 $ 21.89 Add to cart In Stock Affresh Washing Machine Cleaner - 3 pack 23% OFF $ 15.33 $ 19.89 Add to cart In Stock Affresh Washing Machine Cleaner Tablets – 6 Count 16% OFF $ 23.29 $ 27.87 Add to cart In Stock Produce Preserver Filter $ 17.75 Add to cart In Stock Refrigerator Deodorizer $ 29.78 Add to cart In Stock Affresh Ice Machine Cleaner $ 26.87 Add to cart In Stock Back to Top Part Videos Replacing your KitchenAid Dishwasher Lower Dishrack Wheel Back to Top Troubleshooting This part fixes the following symptoms: Not cleaning dishes properly Door won’t close Noisy Door latch failure Leaking Will Not Start This part works with the following products: Dishwasher Part# W10195416 replaces these: W10195416V,  W10195416VP Back to Top Customer Reviews Average Rating: ★★★★★ ★★★★★ 394 Reviews 4.8 Filter By Rating: 5 Stars 348 4 Stars 29 3 Stars 7 2 Stars 3 1 Star 7 Sort by: Highest Rating Most Recent < Prev 1 2 3 Next > Search reviews left by others Search filter: Clear Filter Your search term must have 3 or more characters. Keep searches simple. Use keywords, e.g. \"leaking\", \"pump\", \"broken\" or \"fit\". Sorry, we couldn't find any existing reviews that matched. Try using some different or simpler keywords. ★★★★★ ★★★★★ Kathy Y - June 1, 2024 Verified Purchase Fits perfectly and works great.  Easy to install. Fits perfectly and works great.  Easy to install. ★★★★★ ★★★★★ Paige T - June 24, 2024 Verified Purchase Easy replacement, works great The wheels had really fallen off our old parts, so we ordered a set of four to replace the whole set. They were easy to pop off and have been working smoothly ever since. ★★★★★ ★★★★★ Pamela M - January 25, 2025 Verified Purchase Easy to install I’m very pleased. My part arrives quickly and was so easy to use. ★★★★★ ★★★★★ Robert R - January 16, 2025 Verified Purchase Easy Repair The part was in great condition, came fast and was easy to install. ★★★★★ ★★★★★ Henry *Gilson S - February 5, 2025 Verified Purchase Exactly what I needed Ordered four sets so that I could replace all wheels at one time. Easy to install and got the lower dishrack back in operation. ★★★★★ ★★★★★ Karen S - March 1, 2025 Verified Purchase Replacement part good as the original Part fit perfectly and was easy to install. ★★★★★ ★★★★★ Lamar B - April 25, 2025 Verified Purchase Easy repair, great part, worked as expected Arrived right away, save me from buying a new dishwasher ★★★★★ ★★★★★ Ginger G - May 9, 2025 Verified Purchase Great shopping experience Easy to look up part, order and receive. I am a 74 year old woman and installed them myself! ★★★★★ ★★★★★ Delphine M - April 12, 2025 Verified Purchase Lower dish rack wheel replacement Replaced all 4 wheels. Parts were easy to replace.Efficient and responsive service! . ★★★★★ ★★★★★ William S - April 10, 2025 Verified Purchase Easy Repair Not much to do here: clip wheel pieces to the bottom of the bottom rack.  All done. < Prev 1 2 3 Next > Back to Top Customer Repair Stories Average Repair Rating: 4.8 / 5.0, 28 reviews. What's this? Sort by: Most Helpful Most Recent < Prev 1 2 3 Next > Search Installation Instructions left by others Search filter: Clear Filter Your search term must have 3 or more characters. Keep searches simple. Use keywords, e.g. \"leaking\", \"pump\", \"broken\" or \"fit\". Sorry, we couldn't find any existing installation instruction that matched. Bottom Rack Wheel Assembly Installation was very easy. The online video was excellent and clear. Thanks Albert from LIBERTY TWP, OH Difficulty Level: Very Easy Total Repair Time: Less than 15 mins Tools: Screw drivers 12 of 14 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! The wheels on the bottom ‘basket’ are only fastened by a ‘Snap-in’ (plug) style connector that gets brittle and breaks over time Pop off the shell assembly from the bottom basket and clip/click on a new wheel assembly. Other Parts Used: Dishrack Adjuster and Wheel Assembly Lower Dishrack Wheel Alfred L from WESTBOROUGH, MA Difficulty Level: Really Easy Total Repair Time: Less than 15 mins 17 of 17 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! replace parts to basket did need the strength of husbands hands to pop out old parts Other Parts Used: Rack Stop Clip Lower Dishrack Wheel Eugena from LULING, LA Difficulty Level: Very Easy Total Repair Time: Less than 15 mins 7 of 11 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! Plastic pieces had broken on both the top and bottom racks The parts select site had an excellent breakdown of what I needed to replace. When I got the pieces, however, it wasn't so apparent how to do it. I actually used YouTube video to show the process. The trickiest part was actually uninstalling the broken pieces. I had to work backwards through the YouTube video. The o ... Read more ther tricky bit is having a sense of how hard you can push to snap plastic pieces in and out. Also, watch the whole video! I didn't, and I ran out for a tool (a star driver, I think that's what it's called) that was actually in the bag of screws that came with the assembly. It seems like Kitchen Aid realizes they have a problem with plastic fatigue, because they have replaced some of the plastic parts with metal. If you take your time and stay organized this is a very doable repair. Read less Other Parts Used: Dishwasher Drawer Track Rack Stop Clip Lower Dishrack Wheel Dishwasher Dish Rack Adjuster Kit - Left and Right Side Phelim from NEW YORK, NY Difficulty Level: Easy Total Repair Time: 30 - 60 mins Tools: Nutdriver,  Screw drivers 9 of 12 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! wheel fell off followed video instruction Richard from BOSTON, MA Difficulty Level: Really Easy Total Repair Time: Less than 15 mins 12 of 18 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! Two wheels on the lower rack kept falling off. Very, Very easy - watched the Installation Video highlighted on web page and the entire process took less than 5 minutes! Linda from TRES PINOS, CA Difficulty Level: Very Easy Total Repair Time: Less than 15 mins 1 of 2 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! Wheels fell off These wheel assembly that came on the lower rack of my dishwasher were junk!  They started falling off within 6 months.  I put them back on to the point that the pin in the center of the wheels would no long stay in place, thus the frustrating situation of the wheels falling off often. Assembly was easy peasy! Jan B. from BEAVER, OK Difficulty Level: Really Easy Total Repair Time: Less than 15 mins 4 of 6 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! wheel broke off  the lower rack on my dishwasher. Just snapped in the wheel assembly very easy. Marvin from WANTAGH, NY Difficulty Level: Really Easy Total Repair Time: Less than 15 mins 1 of 2 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! Lower rack's wheels broke, all 4 pairs With a little pressure, I was able to push off the broken wheel pieces with my thumbs. I was able to snap on the new wheel pieces really easily. This job took less than 15 minutes to replace all 4 wheel pieces. Carrie from SAN TAN VLY, AZ Difficulty Level: Really Easy Total Repair Time: Less than 15 mins 4 of 4 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! Replaced wheels on lower rack My husband did the repair.  It was very easy.  He basically just popped off the old wheels and popped on the new ones. Jane from JOLIET, IL Difficulty Level: Very Easy Total Repair Time: Less than 15 mins Tools: Screw drivers 3 of 3 people found this instruction helpful. Was this instruction helpful to you? Thank you for voting! < Prev 1 2 3 Next > Back to Top Questions and Answers ASK A QUESTION Ask our experts a question about this part and we'll get back to you as soon as possible! 9 questions answered by our experts. Sort by: Most Helpful Most Recent < Prev 1 Next > Search Q&A asked by others Search filter: Clear Filter Your search term must have 3 or more characters. Keep searches simple. Use keywords, e.g. \"leaking\", \"pump\", \"broken\" or \"fit\". Sorry, we couldn't find any existing answers that matched.Try using some different or simpler keywords, or submit your new question by using the \"Ask a Question\" button above! Susan December 11, 2023 How many wheel assemblies come in the order? For model number WDT910SAYH0 Hello Susan, thank you for reaching out. The dish-rack roller is sold individually. We hope this information helps! 13 people found this helpful. Was this helpful? Thank you for voting! Lawrence November 21, 2023 For a broken wheel on bottom rack can I replace the wheel only or do you have to replace  whole wheel assembly ? For model number MDB8959SFZ4 Hi Lawrence, Thank you for writing. The Wheel is not sold on its own sorry, the whole Wheel Assembly will need to be replaced. We hope this helps! 9 people found this helpful. Was this helpful? Thank you for voting! Susan May 5, 2024 I lost a pin that holds the wheel on the bottom dish rack.  Is there some way I can purchase a couple of pins only or do I have to buy the entire wheel mechanism? For model number KUDC10IXWH4 Hello Susan, thank you for reaching out. You will need to buy the whole lower dishrack wheel, part number PS3406971. If you need help placing an order for it, please feel free to give us a call! 2 people found this helpful. Was this helpful? Thank you for voting! Abdul May 28, 2024 the top mashine at the end of the sycle  dosent drain the water. For model number KUDD03DTSS3 Hello Abdul, thank you for contacting us. First, check the drain hose to determine if it is kinked, twisted, or bent. If the drain hose is bent, straighten it out. In addition, remove the drain hose and check it for obstructions. If the drain hose has any obstructions, try to remove them. If this is not the issue, you will need to replace the drain pump, part number PS11743087. Good luck with the repair! 1 person found this helpful. Was this helpful? Thank you for voting! Related Parts: Drain Pump $ 154.83 Add to cart In Stock Rich May 29, 2024 I need to replace the wheel on the dishwasher’s lower rack. What is the correct part number? Thanks For model number KUDC10FXSS3 Hi Rich, thank you for getting in touch. The lower dishrack wheel kit for your model is part number PS3406971. If you need help placing an order, customer service is open 7 days a week! 1 person found this helpful. Was this helpful? Thank you for voting! Dan June 13, 2025 Tell me, how do you remove lint from an electric Maytag dryer?   It comes with NO user manuel but stresses the importance of cleaning the lint out. I clean the pull out filter in the dryer...but how can I  clean out the lint screen housing? For model number MED6230HW3 Hello Dan, thank you for getting in touch. You can remove the lint from the lint screen housing by following these steps: 1. Use a vacuum cleaner to remove any lint that has accumulated in the lint screen housing. 2. Dampen a cloth with water, but make sure it's not soaking wet. You can use a mild detergent if necessary, but be sure to rinse the cloth thoroughly to avoid leaving any detergent residue. 3. Gently wipe the lint screen housing with the damp cloth to remove any debris or dust. Be careful not to push any lint further into the housing. 4. Use a dry section of the cloth to wipe the area clean and remove any moisture. We hope this helps! 1 person found this helpful. Was this helpful? Thank you for voting! Gene August 29, 2025 How many lower-rack wheel assemblies are included when I select one into the cart? For model number KDTM354DSS1 Hi Gene, thank you for reaching out. The lower-rack wheel is sold individually. We hope this information is useful! 1 person found this helpful. Was this helpful? Thank you for voting! Lauren February 25, 2024 Hi, do these wheels work with the above model? For model number JDB9000CWS2 Hello Lauren, thank you for your your question. No. The correct Lower Dishrack Wheel is PS11750057. Good luck and have a great day. 1 person found this helpful. Was this helpful? Thank you for voting! Related Parts: Lower Dishrack Wheel Assembly $ 46.02 Add to cart In Stock Dawn November 6, 2025 Is there a video to show how to install a lower dish-rack wheel? For model number KDFE104DSS2 Hi Dawn, thank you for your question. We have a video that should show you how to install the lower dishrack wheel for your model. Good luck with your repair. Was this helpful? Thank you for voting! < Prev 1 Next > ✖ Ask a Question Ask our experts a question on this part and we'll respond as soon as we can. First Name Email Model Number Sorry, we couldn't find a match for \" \". Here's a guide for finding your model number . Question Join our mailing list for expert repair help, discounts and more! Something went wrong. Please try again later. Submit Your Question Has Been Submitted! Our experts will send you an email as soon as your question has been answered. Back to Top Model Cross Reference This part works with the following models: PartSelect Number: PS3406971 Manufacturer Part Number: W10195416 Brand Model Number Description Kenmore 2213222N414 Dishwasher - Kenmore Dishwasher 2213222n414 Kenmore 2213223N414 Dishwasher - Kenmore Dishwasher 2213223n414 Kenmore 2213229N414 Dishwasher - Kenmore Dishwasher 2213229n414 Kenmore 2214523N611 Dishwasher - Kenmore Dishwasher 2214523n611 Kenmore 2214545N711 Dishwasher - Kenmore Dishwasher 2214545n711 Whirlpool 66213292K112 Dishwasher - Whirlpool Dishwasher 66213292k112 Whirlpool 66213299K112 Dishwasher - Whirlpool Dishwasher 66213299k112 Kenmore 66513222N410 Dishwasher - DISHWASHER Kenmore 66513222N411 Dishwasher - DISHWASHER Kenmore 66513222N412 Dishwasher - DISHWASHER Kenmore 66513222N413 Dishwasher - DISHWASHER Kenmore 66513223N410 Dishwasher - DISHWASHER Kenmore 66513223N411 Dishwasher - DISHWASHER Kenmore 66513223N412 Dishwasher - DISHWASHER Kenmore 66513223N413 Dishwasher - DISHWASHER Kenmore 66513223N414 Dishwasher - Dishwasher Kenmore 66513229N410 Dishwasher - DISHWASHER Kenmore 66513229N411 Dishwasher - DISHWASHER Kenmore 66513229N412 Dishwasher - DISHWASHER Kenmore 66513229N413 Dishwasher - DISHWASHER Kenmore 66513229N414 Dishwasher - Dishwasher Kenmore 66513252K110 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513252K111 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513252K112 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513252K113 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513252K114 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513252K115 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513253K110 Dishwasher - Kenmore Dishwasher Model 665.13253K110 (66513253K110, 665 13253K110) Parts Kenmore 66513255K110 Dishwasher - UNDERCOUNTER DISHWASHER Kenmore 66513255K111 Dishwasher - UNDERCOUNTER DISHWASHER Load more... Back to Top Get in touch, we're here to help! 1-866-319-8402 Monday to Saturday 8am - 8pm EST Contact Customer Service Lower Dishrack Wheel $ 33.48 In Stock 1 2 3 4 5 6 7 8 9 10+ Add to cart Subscribe to save! ✖ Stock Status In Stock Item is in stock and will ship today if your order is placed before 4:00 PM Eastern Standard Time. If your order is placed after 4:00 PM EST, the in stock items will ship on the next business day. On Order Item is not in stock and usually ships 3-5 business days from the time you place your order. Special Order Item is not in stock and usually ships 10-15 business days from the time you place your order. NLA - No Longer Available This item is no longer being made by the manufacturer, and cannot be added to your shopping cart. Close [{\"position\":0,\"name\":\"Home\",\"title\":\"Home\",\"url\":\"/\"},{\"position\":1,\"name\":\"Dishwasher\",\"title\":\"Dishwasher\",\"url\":\"/Dishwasher-Parts.htm\"},{\"position\":2,\"name\":\"Wheel or Roller\",\"title\":\"Wheel or Roller\",\"url\":\"/Dishwasher-Wheels-and-Rollers.htm\"},{\"position\":3,\"name\":\"W10195416\",\"title\":\"W10195416\",\"url\":\"\"}] was sucessfully added to your cart! Continue Shopping View Cart You added 1 item to your cart ✖ % OFF $ $ Qty: Total item(s) in cart: Order Subtotal $ *Taxes and shipping will be applied during checkout View Cart Continue Shopping Recently Viewed Items Join Our Mailing List We'll send you expert repair help, discounts, and more! Email Sign Up Error occurred, please verify your email and try again. Your Email Has Been Added to Our Mailing List! PartSelect.com Contact About Us Our History Help Privacy Policy CA Privacy Rights Terms of Use Sitemap Careers Do Not Sell / Share My Personal Info Privacy Request PartSelect Canada Free Repair Help Appliance Repair Instant Repairman Dishwasher Dryer Microwave Range / Stove / Oven Refrigerator Washing Machine Find Your Model Number PartSelect Community X YouTube Channel Facebook Page LinkedIn Blog Just For Fun! Why Shop PartSelect Fast Shipping 365 Day Returns Two Million Parts Easier on the Earth Secure Shopping One-Year Warranty Your Guide to OEM Parts Price Match Guarantee Get the Fix App today All brand logos are trademarks of their respective owners. The PartSelect logo is a Registered Trademark of Atlantic Laundry Centres, Ltd. Copyright © 1999-2025, Eldis Group Partnership. All rights reserved. Start Chat Start Chat Minimize Minimize Chat Price Match We'll match a lower price on genuine manufacturer parts from qualifying online competitors within 14 days of your purchase. The item must be identical, in stock, and from an eligible retailer. Excludes coupons, marketplaces, non-OEM parts, and used/refurbished items. Learn More. Repair Ratings This information is submitted by customers like you who bought this part. For more repair details, see Customer Repair Stories. Price Match We'll match a lower price on genuine manufacturer parts from qualifying online competitors within 14 days of your purchase. The item must be identical, in stock, and from an eligible retailer. Excludes coupons, marketplaces, non-OEM parts, and used/refurbished items. Learn More. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. You May Also Need This information is submitted by customers like you who bought this part. For more repair details, see Customer Repair Stories. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. In Stock Item is in stock and is estimated to be delivered in 2-3 business days via Standard Shipping. mgctlbxN$M360 mgctlbxV$4.6.8 mgctlbxL$C mgctlbxN$MZP mgctlbxV$5.2.5 mgctlbxL$C Enter your email and phone number to get 10% off close sign up dialog Fast shipping and expert support for all your DIY repairs. Get on the email list and stay up-to-date with the latest. Email: Please enter above Sign Up Decline Genuine parts that fit your model await. Join our text list and get even more out of your experience when you sign up for our text updates. Mobile phone number: Please enter above *By signing up for texts, you agree to receive automated recurring marketing (including cart reminders) and support messages from PartSelect. You also accept the Terms and Privacy . Consent is not a condition of purchase. Msg frequency varies. Msg & data rates may apply. Text STOP to unsubscribe. Join the List By signing up for texts* Decline Check your texts and don't forget to reply Y Continue Shopping close sign up dialog."
+}
+```
+
+
+
+Semantic search metadata:
+   "product id" : manufacturer part number (identifier in both SS and RAG) (exact value filter)
+    "product name": ( fuzzy filter ( contains))
+    "number of reviews: range filter / exact number
+   rated by verfied customers or not: exact filter
+   official OEM: yes / no exact value filter
+    "partselect_number_block": "PartSelect Number PS3406971",  exact value filter
+  "manufacturer_part_number_block": "Manufacturer Part Number W10195416",( again). exact value filter
+  "manufactured_by_block": "Manufactured by Whirlpool for KitchenAid, Whirlpool, Maytag, Kenmore",  fuzzy filter ( string)
+  "price_block": "$33.48", ( range filter)
+  "availability_block": "In Stock", ( exact filter)
+  "shipping_time_block": "Order now and your part arrives by Dec 15!", (fuzzy filter)
+  "installation_difficulty_block": "Very Easy" (fuzzy filter)
+  "installation_time_block": "15 - 30 mins", (range/ fuzzy)
+"works with aplliances" : (under this part works with the following products) (fuzzy filter)
+  "replacable part numbers": (under this part# replaces.)(fuzzy filter)
+
+"model_cross_reference": ( what models this part works weel with) [
+    "Kenmore 2213222N414 Dishwasher",
+    "Kenmore 2213223N414 Dishwasher",
+    "Kenmore 2213229N414 Dishwasher",
+    "Kenmore 2214523N611 Dishwasher",
+    "Kenmore 2214545N711 Dishwasher",
+    "Whirlpool 66213292K112 Dishwasher",
+    "Whirlpool 66213299K112 Dishwasher",
+    "Kenmore 66513222N410 Dishwasher",
+    "Kenmore 66513222N411 Dishwasher",
+    "Kenmore 66513222N412 Dishwasher",
+    "Kenmore 66513222N413 Dishwasher",
+    "Kenmore 66513223N410 Dishwasher",
+    "Kenmore 66513223N411 Dishwasher",
+    "Kenmore 66513223N412 Dishwasher",
+    "Kenmore 66513223N413 Dishwasher",
+    "Kenmore 66513223N414 Dishwasher",
+    "Kenmore 66513229N410 Dishwasher",
+    "Kenmore 66513229N411 Dishwasher",
+    "Kenmore 66513229N412 Dishwasher",
+    "Kenmore 66513229N413 Dishwasher",
+    "Kenmore 66513229N414 Dishwasher",
+    "Kenmore 66513252K110 Dishwasher",
+    "Kenmore 66513252K111 Dishwasher",
+    "Kenmore 66513252K112 Dishwasher",
+    "Kenmore 66513252K113 Dishwasher",
+    "Kenmore 66513252K114 Dishwasher",
+    "Kenmore 66513252K115 Dishwasher",
+    "Kenmore 66513253K110 Dishwasher",
+    "Kenmore 66513255K110 Dishwasher",
+    "Kenmore 66513255K111 Dishwasher"
+  ],
+
+Semantic search embeddings: 
+  
+product name: 
+product description: 
+manufactured by block:
+availability block:
+shipping time block: 
+installation difficulty:
+installation time:
+why buy this real (OEM) thing: 
+Benefits of OEM : POints under OEM from PartSelect
+Disadvantages of other manufacturer: Points under generic.
+
+
+SS documents:
+"product id" : manufacturer part number (identifier in both SS and RAG)
+    "product name": 
+    "number of reviews: 
+   rated by verfied customers or not:
+   official OEM: yes / no
+    "partselect_number_block": "PartSelect Number PS3406971",
+  "manufacturer_part_number_block": "Manufacturer Part Number W10195416",( again)
+  "manufactured_by_block": "Manufactured by Whirlpool for KitchenAid, Whirlpool, Maytag, Kenmore",
+  "price_block": "$33.48",
+  "availability_block": "In Stock",
+  "shipping_time_block": "Order now and your part arrives by Dec 15!",
+  "installation_difficulty_block": "Very Easy",
+  "installation_time_block": "15 - 30 mins",
+
+  "product_description": "This OEM gray Dishwasher Lower Dishrack Wheel Assembly is a plastic kit that allows the rack to slide in and out of the dishwasher easily. If it breaks or becomes damaged, sliding will feel difficult. This can happen due to normal wear and tear, and the part should be replaced if this occurs. Check your model number and user manual to make sure this part is correct. It attaches directly to the dishrack. To repair, open the dishwasher door and pull out the lower dishrack. Next, push the tab from both sides and it should pop out. To install the new wheel assembly, place it on the rack and make sure the caps overlap the wire from the inside before you clip it in place by pushing the wheel. It measures roughly 3x6 inches.",
+ 
+ why buy this real (OEM) thing: 
+ Benefits of OEM : POints under OEM from PartSelect
+ Disadvantages of other manufacturer: Points under generic.
+ "model_cross_reference": ( what models this part works weel with) [
+    "Kenmore 2213222N414 Dishwasher",
+    "Kenmore 2213223N414 Dishwasher",
+    "Kenmore 2213229N414 Dishwasher",
+    "Kenmore 2214523N611 Dishwasher",
+    "Kenmore 2214545N711 Dishwasher",
+    "Whirlpool 66213292K112 Dishwasher",
+    "Whirlpool 66213299K112 Dishwasher",
+    "Kenmore 66513222N410 Dishwasher",
+    "Kenmore 66513222N411 Dishwasher",
+    "Kenmore 66513222N412 Dishwasher",
+    "Kenmore 66513222N413 Dishwasher",
+    "Kenmore 66513223N410 Dishwasher",
+    "Kenmore 66513223N411 Dishwasher",
+    "Kenmore 66513223N412 Dishwasher",
+    "Kenmore 66513223N413 Dishwasher",
+    "Kenmore 66513223N414 Dishwasher",
+    "Kenmore 66513229N410 Dishwasher",
+    "Kenmore 66513229N411 Dishwasher",
+    "Kenmore 66513229N412 Dishwasher",
+    "Kenmore 66513229N413 Dishwasher",
+    "Kenmore 66513229N414 Dishwasher",
+    "Kenmore 66513252K110 Dishwasher",
+    "Kenmore 66513252K111 Dishwasher",
+    "Kenmore 66513252K112 Dishwasher",
+    "Kenmore 66513252K113 Dishwasher",
+    "Kenmore 66513252K114 Dishwasher",
+    "Kenmore 66513252K115 Dishwasher",
+    "Kenmore 66513253K110 Dishwasher",
+    "Kenmore 66513255K110 Dishwasher",
+    "Kenmore 66513255K111 Dishwasher"
+  ],
+
+
+RAG metadata( same as ss metadata):
+
+"product id" : manufacturer part number (identifier in both SS and RAG)
+    "product name": 
+    "number of reviews: 
+   rated by verfied customers or not:
+   official OEM: yes / no
+    "partselect_number_block": "PartSelect Number PS3406971",
+  "manufacturer_part_number_block": "Manufacturer Part Number W10195416",( again)
+  "manufactured_by_block": "Manufactured by Whirlpool for KitchenAid, Whirlpool, Maytag, Kenmore",
+  "price_block": "$33.48",
+  "availability_block": "In Stock",
+  "shipping_time_block": "Order now and your part arrives by Dec 15!",
+  "installation_difficulty_block": "Very Easy",
+  "installation_time_block": "15 - 30 mins",
+works with aplliances" : (under this part works with the following products)
+  "replacable part numbers": (under this part# replaces.)
+
+RAG embeddings:
+ "related_parts": [(under you may also need)
+    {
+      "title": "Affresh Dishwasher Cleaner Tablets - 6",
+      "price":
+      "availablilty" :
+      "offer percentage":
+    },
+    ...likewise for all related parts
+  ],
+  "troubleshooting_symptoms": [
+    This part fixes the following symptoms: {"Not cleaning dishes properly",
+    "Door won’t close",
+    "Noisy",
+    "Door latch failure",
+    "Leaking",
+    "Will Not Start"}
+    
+  ],
+
+  "customer_reviews" ( retieve all customer reviews): [
+    {
+      "rating": "5",
+      "title": "Fits perfectly and works great.  Easy to install.",
+      "body": "Fits perfectly and works great.  Easy to install.",
+      "date": "June 1, 2024"
+      "verfieid purchase": 
+    },
+    .... like wise for all reviews
+  ],
+  "customer_repair_stories": [
+    {
+      "title": "Bottom Rack Wheel Assembly",
+      "story": "Installation was very easy. The online video was excellent and clear. Thanks",
+      "difficulty": "Very Easy",
+      "time": "Less than 15 mins"
+      "tools": 
+    },
+    .. for all customer repairs stories.
+  ],
+  "qa_section": [
+    {
+      "question": "How many wheel assemblies come in the order? For model number WDT910SAYH0",
+      "answer": "The dish-rack roller is sold individually. We hope this information helps!"
+      "number of people who found this helpful": 
+    },
+    .. likewise for all questions and answers.
+  ],
+  
+  
+
+  RAG docuents : same as embeddings. 
+
+
+
+The agent has not called any tools:: content="I'll execute the given plan step by step. The plan calls for using `hybrid_search` to find the dishwasher part PS10065979 price.\n\n**Step 1 Execution:** I'm calling `hybrid_search` with the specified parameters to find the dishwasher part with part number PS10065979 and get its price information." additional_kwargs={'refusal': None} response_metadata={'token_usage': {'completion_tokens': 236, 'prompt_tokens': 1754, 'total_tokens': 1990, 'completion_tokens_details': None, 'prompt_tokens_details': {'audio_tokens': None, 'cached_tokens': 320}, 'prompt_cache_hit_tokens': 320, 'prompt_cache_miss_tokens': 1434}, 'model_provider': 'deepseek', 'model_name': 'deepseek-chat', 'system_fingerprint': 'fp_eaab8d114b_prod0820_fp8_kvcache', 'id': 'eba3aeac-d08c-4afe-94b3-af0b1e712814', 'finish_reason': 'tool_calls', 'logprobs': None} id='lc_run--7f73a1d2-f345-4cc4-a0f2-e1a469963dd2-0' invalid_tool_calls=[{'type': 'invalid_tool_call', 'id': 'call_00_a2EQ10XVhkbJXg08RkEdRI1F', 'name': 'hybrid_search', 'args': '{"chroma_collection": semantic_col, "query": "dishwasher part PS10065979 price", "filters": [{"field": "partselect_number_block", "op": "eq", "value": "PS10065979"}], "embeddings": embeddings, "alpha": 0.8, "k_final": 1}', 'error': 'Function hybrid_search arguments:\n\n{"chroma_collection": semantic_col, "query": "dishwasher part PS10065979 price", "filters": [{"field": "partselect_number_block", "op": "eq", "value": "PS10065979"}], "embeddings": embeddings, "alpha": 0.8, "k_final": 1}\n\nare not valid JSON. Received JSONDecodeError Expecting value: line 1 column 23 (char 22)\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE '}] usage_metadata={'input_tokens': 1754, 'output_tokens': 236, 'total_tokens': 1990, 'input_token_details': {'cache_read': 320}, 'output_token_details': {}}
+
+
+
+[{'name': 'hybrid_search', 'args': {'chroma_collection': 'semantic_col', 'query': 'dishwasher part PS10065979 price', 'filters': [{'field': 'partselect_number_block', 'op': 'eq', 'value': 'PS10065979'}]

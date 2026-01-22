@@ -1,0 +1,10 @@
+# Omit the virtual environment
+backend_v/
+backend_v2/
+#omit the __pycache__
+__pycache__/
+**/__pycache__/
+# omit the environment variables
+.env
+vector_dbs/
+.DS_Store

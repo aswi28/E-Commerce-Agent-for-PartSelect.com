@@ -1,0 +1,59 @@
+/* PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 10px 0;
+}
+
+/* PART CARD */
+.part-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.part-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 6px;
+}
+
+.part-price {
+  font-size: 18px;
+  color: #0077cc;
+  margin: 8px 0;
+}
+
+.part-meta p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+/* FINAL TEXT */
+.agent-final-text {
+  padding: 10px;
+  border-left: 4px solid #0077cc;
+  background: #f0f7ff;
+  border-radius: 6px;
+  white-space: pre-wrap;
+}
+
+/* PDF CARD */
+.pdf-card {
+  padding: 14px;
+  background: #eef9e8;
+  border-left: 4px solid #4caf50;
+  border-radius: 6px;
+}
+
+.download-btn {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #4caf50;
+  color: white;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}

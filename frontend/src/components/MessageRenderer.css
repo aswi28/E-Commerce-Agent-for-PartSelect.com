@@ -1,0 +1,72 @@
+/* GENERAL ASSISTANT TEXT BUBBLES */
+.assistant-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #222;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* ALIGNMENT AND MESSAGE SPACING */
+.assistant-message-container,
+.user-message-container {
+  width: 100%;
+  display: flex;
+  margin-bottom: 12px;
+}
+
+/* User bubble text alignment */
+.user-message-container {
+  justify-content: flex-end;
+}
+
+/* Assistant bubble text alignment */
+.assistant-message-container {
+  justify-content: flex-start;
+}
+
+/* Bubble background styles */
+.message {
+  padding: 12px 14px;
+  max-width: 75%;
+  border-radius: 12px;
+  font-size: 15px;
+  overflow-wrap: break-word;
+}
+
+/* USER BUBBLE */
+.user-message {
+  background: #daf0ff;
+  color: #003a66;
+  border: 1px solid #b5ddff;
+}
+
+/* ASSISTANT BUBBLE */
+.assistant-message {
+  background: #f4f4f4;
+  color: #222;
+  border: 1px solid #e1e1e1;
+}
+
+/* SUGGESTION BOX SPACING FIX */
+.suggestion-box {
+  margin: 4px 0 10px 0;
+  padding-bottom: 6px;
+}
+
+/* Final answers that come as blocks */
+.agent-final-text {
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef4ff;
+  border-left: 4px solid #4c77ff;
+  color: #1a2a66;
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+/* Gap between suggestion items, product grids, etc. */
+.message > *:not(:last-child) {
+  margin-bottom: 6px;
+}

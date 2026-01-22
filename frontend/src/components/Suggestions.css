@@ -1,0 +1,40 @@
+.suggestion-box {
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.suggestion-box.completeness {
+  background: #fff9e6;
+  border-left: 4px solid #d7de11;
+}
+
+.suggestion-box.correctness {
+  background: #ffeaea;
+  border-left: 4px solid #da1b0e;
+}
+
+.suggestion-title {
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.suggestions-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestion-pill {
+  padding: 6px 12px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #f4b400;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.invalid-pill {
+  border-color: #d93025;
+  color: #d93025;
+}
